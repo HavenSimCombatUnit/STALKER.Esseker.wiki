@@ -1,4 +1,4 @@
-# List of mods currently
+# List of mods currently (v0.1)
 
 * CBA_A3
 * CUP Weapons
