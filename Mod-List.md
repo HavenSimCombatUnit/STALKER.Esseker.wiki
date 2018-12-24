@@ -10,3 +10,4 @@
 * Friths Ruin
 * ALIVE
 * RHSAFRF
+* Chernarus Redux
