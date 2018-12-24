@@ -8,3 +8,5 @@
 *Testable features*
 * "Random" spawning
 * Full faction skirmishes
+* Health, Food and Drink systems
+* Money acquisition
