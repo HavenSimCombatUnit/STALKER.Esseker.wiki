@@ -6,7 +6,15 @@
 * Health, Food and Drink systems
 * Money acquisition
 * Radiation zones
-* Anomaly detectors
+* Anomaly detectors and bolts
+* Bandit Hideouts
+* Bandit Camps
+* Trader Camp
+* Infection
+* Crashed helicopter
+
+*Disabled features (for testing)*
+* Random spawn
 
 ## Version 0.1
 
