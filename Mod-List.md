@@ -1,4 +1,4 @@
-# List of mods (v0.1)
+# List of mods (v0.2)
 
 * CBA_A3
 * CUP Weapons
