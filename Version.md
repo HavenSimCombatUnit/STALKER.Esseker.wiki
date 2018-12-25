@@ -1,8 +1,7 @@
 ## Version 0.2
 
 *Testable features*
-* "Random" spawning
-* Full faction skirmishes
+* Full faction skirmishes - in-game factions
 * Health, Food and Drink systems
 * Money acquisition
 * Radiation zones
