@@ -11,6 +11,7 @@
 * Trader Camp
 * Infection
 * Crashed helicopter
+* Randomized main faction on HO, BC, NR
 
 *Disabled features (for testing)*
 * Random spawn
